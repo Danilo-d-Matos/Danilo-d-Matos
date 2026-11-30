@@ -13,7 +13,7 @@ I coordinate technology projects, run operations and build working systems aroun
 
 AI systems to organise context, decisions and documents<br>
 Study and productivity tools<br>
-Digital presence and products (ScreenB, WO!, Gastrocorte)
+Digital presence and digital products
 
 ### <img src="assets/icons/code.svg" width="22" height="22" align="absmiddle" alt=""> Tools
 
@@ -35,7 +35,7 @@ Coordeno projectos tecnológicos, giro operações e construo sistemas de trabal
 
 Sistemas de IA para organizar contexto, decisões e documentos<br>
 Ferramentas de estudo e produtividade<br>
-Presença digital e produtos (ScreenB, WO!, Gastrocorte)
+Presença digital e produtos digitais
 
 ### <img src="assets/icons/mail.svg" width="22" height="22" align="absmiddle" alt=""> Contacto
 
