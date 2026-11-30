@@ -1,43 +1,42 @@
-# Danilo José de Matos
+<img src="assets/banner.png" alt="Danilo Matos" width="100%">
 
-Project and operations management, with AI applied to everyday work.
-Between Angola and Portugal.
+**Project and operations management · Applied AI · Digital systems**<br>
+📍 Évora, Portugal · Angola
 
-## What I do
+<img src="assets/divider.svg" width="100%" alt="">
 
-I coordinate technology projects, run operations and build working
-systems around AI agents. Today my time is split between Mentai (Évora),
-AFRIZONA and Diário 94.
+### 🧭 What I do
 
-## Currently working on
+I coordinate technology projects, run operations and build working systems around AI agents. Today my time is split between Mentai (Évora), AFRIZONA and Diário 94.
 
-- AI systems to organise context, decisions and documents
-- Study and productivity tools
-- Digital presence and products at Mentai (ScreenB, WO!, Gastrocorte)
+### 🚀 Currently working on
 
-## Contact
+🤖 AI systems to organise context, decisions and documents<br>
+📚 Study and productivity tools<br>
+🌐 Digital presence and products at Mentai (ScreenB, WO!, Gastrocorte)
 
-[LinkedIn](https://www.linkedin.com/in/danilo-jos%C3%A9-de-matos-002043126/) · [Instagram](https://www.instagram.com/danilo.d.matos/)
+### 🧰 Tools
 
----
+<img src="https://skillicons.dev/icons?i=figma,wordpress,ps,ai,html,css,github&theme=dark" alt="Figma, WordPress, Photoshop, Illustrator, HTML, CSS, GitHub">
 
-# Danilo José de Matos
+### 📬 Contact
 
-Gestão de projectos e operações, com IA aplicada ao trabalho do dia-a-dia.
-Entre Angola e Portugal.
+💼 [LinkedIn](https://www.linkedin.com/in/danilo-jos%C3%A9-de-matos-002043126/) · 📸 [Instagram](https://www.instagram.com/danilo.d.matos/)
 
-## O que faço
+<img src="assets/divider.svg" width="100%" alt="">
 
-Coordeno projectos tecnológicos, giro operações e construo sistemas de
-trabalho com agentes de IA. Hoje divido o tempo entre a Mentai (Évora),
-a AFRIZONA e o Diário 94.
+**Gestão de projectos e operações · IA aplicada · Sistemas digitais**
 
-## A trabalhar em
+### 🧭 O que faço
 
-- Sistemas de IA para organizar contexto, decisões e documentos
-- Ferramentas de estudo e produtividade
-- Presença digital e produtos da Mentai (ScreenB, WO!, Gastrocorte)
+Coordeno projectos tecnológicos, giro operações e construo sistemas de trabalho com agentes de IA. Hoje divido o tempo entre a Mentai (Évora), a AFRIZONA e o Diário 94.
 
-## Contacto
+### 🚀 A trabalhar em
 
-[LinkedIn](https://www.linkedin.com/in/danilo-jos%C3%A9-de-matos-002043126/) · [Instagram](https://www.instagram.com/danilo.d.matos/)
+🤖 Sistemas de IA para organizar contexto, decisões e documentos<br>
+📚 Ferramentas de estudo e produtividade<br>
+🌐 Presença digital e produtos da Mentai (ScreenB, WO!, Gastrocorte)
+
+### 📬 Contacto
+
+💼 [LinkedIn](https://www.linkedin.com/in/danilo-jos%C3%A9-de-matos-002043126/) · 📸 [Instagram](https://www.instagram.com/danilo.d.matos/)
