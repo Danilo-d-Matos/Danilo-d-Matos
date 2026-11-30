@@ -3,7 +3,7 @@
 **Project and operations management · Applied AI · Digital systems**<br>
 <img src="assets/icons/map-pin.svg" width="16" height="16" align="absmiddle" alt=""> Évora, Portugal · Angola
 
-<img src="assets/divider.svg" width="100%" alt="">
+<img src="assets/divider-animated.svg" width="100%" alt="">
 
 ### <img src="assets/icons/compass.svg" width="22" height="22" align="absmiddle" alt=""> What I do
 
@@ -23,7 +23,7 @@ Digital presence and digital products
 
 [LinkedIn](https://www.linkedin.com/in/danilo-jos%C3%A9-de-matos-002043126/) · [Instagram](https://www.instagram.com/danilo.d.matos/)
 
-<img src="assets/divider.svg" width="100%" alt="">
+<img src="assets/divider-animated.svg" width="100%" alt="">
 
 **Gestão de projectos e operações · IA aplicada · Sistemas digitais**
 
