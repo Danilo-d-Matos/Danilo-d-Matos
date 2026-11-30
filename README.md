@@ -7,13 +7,13 @@
 
 ### <img src="assets/icons/compass.svg" width="22" height="22" align="absmiddle" alt=""> What I do
 
-I coordinate technology projects, run operations and build working systems around AI agents. Today my time is split between Mentai (Évora), AFRIZONA and Diário 94.
+I coordinate technology projects, run operations and build working systems around AI agents.
 
 ### <img src="assets/icons/activity.svg" width="22" height="22" align="absmiddle" alt=""> Currently working on
 
 AI systems to organise context, decisions and documents<br>
 Study and productivity tools<br>
-Digital presence and products at Mentai (ScreenB, WO!, Gastrocorte)
+Digital presence and products (ScreenB, WO!, Gastrocorte)
 
 ### <img src="assets/icons/code.svg" width="22" height="22" align="absmiddle" alt=""> Tools
 
@@ -29,13 +29,13 @@ Digital presence and products at Mentai (ScreenB, WO!, Gastrocorte)
 
 ### <img src="assets/icons/compass.svg" width="22" height="22" align="absmiddle" alt=""> O que faço
 
-Coordeno projectos tecnológicos, giro operações e construo sistemas de trabalho com agentes de IA. Hoje divido o tempo entre a Mentai (Évora), a AFRIZONA e o Diário 94.
+Coordeno projectos tecnológicos, giro operações e construo sistemas de trabalho com agentes de IA.
 
 ### <img src="assets/icons/activity.svg" width="22" height="22" align="absmiddle" alt=""> A trabalhar em
 
 Sistemas de IA para organizar contexto, decisões e documentos<br>
 Ferramentas de estudo e produtividade<br>
-Presença digital e produtos da Mentai (ScreenB, WO!, Gastrocorte)
+Presença digital e produtos (ScreenB, WO!, Gastrocorte)
 
 ### <img src="assets/icons/mail.svg" width="22" height="22" align="absmiddle" alt=""> Contacto
 
